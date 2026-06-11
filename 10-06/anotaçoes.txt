@@ -1,0 +1,5 @@
+OBJETOS
+CLASSE
+
+THIS
+referencia o objeto
